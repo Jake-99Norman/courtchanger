@@ -1,0 +1,26 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #111;
+    overflow: hidden;
+    font-family: sans-serif;
+}
+
+canvas {
+    display: block;
+    background: #111;
+}
+
+.controls{
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 10;
+}
+
+button{
+    padding: 8px 12px;
+    margin-right: 6px;
+    cursor: pointer;
+}
